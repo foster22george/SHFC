@@ -1174,3 +1174,10 @@
 2026-12-20 09:11:10,033 - ERROR - 12:00 Daily scrape attempt 2 failed: EmptyDataError: No columns to parse from file
 2026-12-20 09:11:10,033 - ERROR - 12:00 Daily scrape failed after 2 full attempts
 2026-12-20 09:11:10,033 - ERROR - 12:00 scrape job completely failed: No columns to parse from file
+2026-12-21 10:15:21,383 - INFO - 12:00 Daily scrape starting (attempt 1/2)
+2026-12-21 10:17:03,479 - ERROR - 12:00 Daily scrape attempt 1 failed: Exception: Scrape quality too low: 10/10 failed
+2026-12-21 10:17:03,479 - INFO - Waiting 30 seconds before full retry...
+2026-12-21 10:17:33,509 - INFO - 12:00 Daily scrape starting (attempt 2/2)
+2026-12-21 10:19:15,541 - ERROR - 12:00 Daily scrape attempt 2 failed: EmptyDataError: No columns to parse from file
+2026-12-21 10:19:15,541 - ERROR - 12:00 Daily scrape failed after 2 full attempts
+2026-12-21 10:19:15,541 - ERROR - 12:00 scrape job completely failed: No columns to parse from file
